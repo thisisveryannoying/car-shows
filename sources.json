@@ -1510,6 +1510,54 @@
       "added": "followed",
       "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
       "addedOn": "2026-11-28"
+    },
+    {
+      "name": "AOC Sussex, Surrey & Hampshire",
+      "url": "https://www.aocssh.co.uk/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-28",
+      "focus": "car shows, meets and motoring events in West Sussex"
+    },
+    {
+      "name": "Mini Club Sussex",
+      "url": "https://www.miniclubsussex.co.uk/services/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-28",
+      "focus": "car shows, meets and motoring events in West Sussex"
+    },
+    {
+      "name": "MG Car Club South East",
+      "url": "https://www.mgccse.co.uk/category/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-28",
+      "focus": "car shows, meets and motoring events in West Sussex"
+    },
+    {
+      "name": "Alfa Romeo Owners Club, Kent & East Sussex Section",
+      "url": "https://aroc-uk.com/community/area-sections/kent-east-sussex/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-28",
+      "focus": "car shows, meets and motoring events in West Sussex"
+    },
+    {
+      "name": "MG Car Club South East (more)",
+      "url": "https://www.mgccse.co.uk/2026-events-calendar/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.mgccse.co.uk/category/events/",
+      "addedOn": "2026-11-28"
+    },
+    {
+      "name": "Alfa Romeo Owners Club, Kent & East Sussex Section (more)",
+      "url": "https://aroc-uk.com/community/area-sections/kent-east-sussex/calendar-at-a-glance/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://aroc-uk.com/community/area-sections/kent-east-sussex/events/",
+      "addedOn": "2026-11-28"
     }
   ]
 }
