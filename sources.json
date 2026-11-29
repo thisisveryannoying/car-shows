@@ -1558,6 +1558,62 @@
       "added": "followed",
       "from": "https://aroc-uk.com/community/area-sections/kent-east-sussex/events/",
       "addedOn": "2026-11-28"
+    },
+    {
+      "name": "Brighton & Hove Motor Club",
+      "url": "https://bhmc.club/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in East Sussex"
+    },
+    {
+      "name": "Hooe's Old Motor Club",
+      "url": "https://www.hooeoldmotorclub.org.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in East Sussex"
+    },
+    {
+      "name": "Kent & East Sussex Railway",
+      "url": "https://kesr.org.uk/austin-counties-car-rally/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in East Sussex"
+    },
+    {
+      "name": "Surrey and Sussex BMW Owners Club (more)",
+      "url": "https://surreysussexbmwoc.co.uk/events/month/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Alfa Romeo Owners Club, Kent & East Sussex Section (more)",
+      "url": "https://aroc-uk.com/events",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://aroc-uk.com/community/area-sections/kent-east-sussex/events/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Brighton & Hove Motor Club (more)",
+      "url": "https://bhmc.club/goodwood-sprints/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://bhmc.club/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Hooe's Old Motor Club (more)",
+      "url": "https://www.hooeoldmotorclub.org.uk/calendar.html",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.hooeoldmotorclub.org.uk/",
+      "addedOn": "2026-11-29"
     }
   ]
 }
