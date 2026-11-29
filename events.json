@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T04:22:12.898Z",
-  "count": 469,
+  "updated": "2026-11-29T10:14:01.334Z",
+  "count": 478,
   "events": [
     {
       "id": "raf64263a424476233e7d765b",
@@ -681,6 +681,26 @@
       "url": "https://www.classicsaturdays.co.uk/events-1",
       "source": "Classic Saturdays",
       "sourceUrl": "https://www.classicsaturdays.co.uk/events-1"
+    },
+    {
+      "id": "raac9a21f0ce32562088385e1",
+      "name": "Kent Classic and Sports Car Club Monthly Meeting",
+      "type": "meet",
+      "start": "2026-12-10T18:00",
+      "end": "2026-12-10",
+      "timeKnown": true,
+      "venue": "The Three Mariners",
+      "town": "Rainham",
+      "postcode": "",
+      "lat": 51.51869,
+      "lon": 0.18989,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "Informal monthly evening social for classic and sports car enthusiasts at a Rainham pub, with drinks and food.",
+      "url": "https://kcandscc.co.uk/next-club-meeting-14th-december-2023/",
+      "source": "Kent Classic and Sports Car Club",
+      "sourceUrl": "https://kcandscc.co.uk/"
     },
     {
       "id": "rc5d310012726cb535f693692",
@@ -1783,6 +1803,26 @@
       "sourceUrl": "https://www.classicsaturdays.co.uk/events-1"
     },
     {
+      "id": "rfe9b743d4d59dec5929b7f6d",
+      "name": "Kent Classic and Sports Car Club Monthly Meeting",
+      "type": "meet",
+      "start": "2027-01-14T18:00",
+      "end": "2027-01-14",
+      "timeKnown": true,
+      "venue": "The Three Mariners",
+      "town": "Rainham",
+      "postcode": "",
+      "lat": 51.51869,
+      "lon": 0.18989,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "Informal monthly evening social for classic and sports car enthusiasts at a Rainham pub, with drinks and food.",
+      "url": "https://kcandscc.co.uk/",
+      "source": "Kent Classic and Sports Car Club",
+      "sourceUrl": "https://kcandscc.co.uk/"
+    },
+    {
       "id": "rbf8e5a00638c21f165351402",
       "name": "Classic Vehicle Meet at Wady's Cider",
       "type": "meet",
@@ -2441,6 +2481,26 @@
       "url": "https://www.classicsaturdays.co.uk/events-1",
       "source": "Classic Saturdays",
       "sourceUrl": "https://www.classicsaturdays.co.uk/events-1"
+    },
+    {
+      "id": "r00691725c29f36cfa77c223b",
+      "name": "Kent Classic and Sports Car Club Monthly Meeting",
+      "type": "meet",
+      "start": "2027-02-11T18:00",
+      "end": "2027-02-11",
+      "timeKnown": true,
+      "venue": "The Three Mariners",
+      "town": "Rainham",
+      "postcode": "",
+      "lat": 51.51869,
+      "lon": 0.18989,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "Informal monthly evening social for classic and sports car enthusiasts at a Rainham pub, with drinks and food.",
+      "url": "https://kcandscc.co.uk/",
+      "source": "Kent Classic and Sports Car Club",
+      "sourceUrl": "https://kcandscc.co.uk/"
     },
     {
       "id": "rcfeaff14719aad453778cfd2",
@@ -3803,6 +3863,26 @@
       "sourceUrl": "https://southoxoncarclub.co.uk/"
     },
     {
+      "id": "r197b37327b3ccd40dda8a17d",
+      "name": "Practical Classics Classic Car & Restoration Show 2027",
+      "type": "classic",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "timeKnown": false,
+      "venue": "NEC Birmingham",
+      "town": "Birmingham",
+      "postcode": "",
+      "lat": 52.47928,
+      "lon": -1.90294,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "spectate",
+      "desc": "Indoor classic car and restoration show where AROC and its 916 Register will have display stands. Members can get a ticket discount code.",
+      "url": "https://aroc-uk.com/events/nec-restoration-show-2/",
+      "source": "Alfa Romeo Owners Club, Kent & East Sussex Section (more)",
+      "sourceUrl": "https://aroc-uk.com/events"
+    },
+    {
       "id": "rd606f35ea3284684da275bf2",
       "name": "Formula Single Seater Experience",
       "type": "track",
@@ -4583,6 +4663,26 @@
       "sourceUrl": "https://www.gtm.org.uk/events"
     },
     {
+      "id": "r1c8874c2290585bf42789a51",
+      "name": "Amberley",
+      "type": "classic",
+      "start": "2027-04-11",
+      "end": "2027-04-11",
+      "timeKnown": false,
+      "venue": "Amberley",
+      "town": "Amberley",
+      "postcode": "",
+      "lat": 52.12662,
+      "lon": -2.66731,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "A classic car outing to Amberley on the Basingstoke Classic Car Club calendar.",
+      "url": "https://www.basingstokeclassiccarclub.org.uk/calendar.html",
+      "source": "Basingstoke Classic Car Club",
+      "sourceUrl": "https://www.basingstokeclassiccarclub.org.uk/calendar.html"
+    },
+    {
       "id": "r152444e44af6450c5c0d5764",
       "name": "Aston Martin Experience",
       "type": "track",
@@ -5163,6 +5263,26 @@
       "sourceUrl": "https://www.beaulieu.co.uk/events/"
     },
     {
+      "id": "r0ffb20b184c7a3ebeeeeae8a",
+      "name": "Spring Alfa Day 2027",
+      "type": "classic",
+      "start": "2027-04-25",
+      "end": "2027-04-25",
+      "timeKnown": false,
+      "venue": "Shuttleworth",
+      "town": "Old Warden",
+      "postcode": "",
+      "lat": 52.08544,
+      "lon": -0.34013,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "Alfa Romeo Owners Club gathering at the Shuttleworth estate, home to historic aircraft, veteran cars and classic motorcycles.",
+      "url": "https://aroc-uk.com/events/spring-alfa-day-2027/",
+      "source": "Alfa Romeo Owners Club, Kent & East Sussex Section (more)",
+      "sourceUrl": "https://aroc-uk.com/events"
+    },
+    {
       "id": "ree1a68e288b156a95e6ab62d",
       "name": "Great British Car Shows: Drive It Day 2027",
       "type": "classic",
@@ -5321,6 +5441,26 @@
       "url": "https://www.vscc.co.uk/page/events?eventID=2095",
       "source": "Vintage Sports-Car Club",
       "sourceUrl": "https://www.vscc.co.uk/page/events"
+    },
+    {
+      "id": "raedac51a26be5e1c171da6ce",
+      "name": "South West Alfa Day 2027",
+      "type": "classic",
+      "start": "2027-05-02",
+      "end": "2027-05-02",
+      "timeKnown": false,
+      "venue": "Stithians Showground",
+      "town": "Stithians",
+      "postcode": "",
+      "lat": 50.18873,
+      "lon": -5.17784,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "Alfa Romeo Owners Club day at Stithians Showground in Cornwall, near Truro, Falmouth and Redruth.",
+      "url": "https://aroc-uk.com/events/south-west-alfa-day-2027/",
+      "source": "Alfa Romeo Owners Club, Kent & East Sussex Section (more)",
+      "sourceUrl": "https://aroc-uk.com/events"
     },
     {
       "id": "r4f88c3e8db3791faced42319",
@@ -6337,7 +6477,7 @@
       "priceLook": null,
       "priceCar": null,
       "mode": "both",
-      "desc": "A show in Abingdon on the Basingstoke Classic Car Club's calendar, where club members attend with their classic cars.",
+      "desc": "A show in Abingdon attended by Basingstoke Classic Car Club members with their classic cars.",
       "url": "https://www.basingstokeclassiccarclub.org.uk/calendar.html",
       "source": "Basingstoke Classic Car Club",
       "sourceUrl": "https://www.basingstokeclassiccarclub.org.uk/calendar.html"
@@ -6717,7 +6857,7 @@
       "priceLook": null,
       "priceCar": null,
       "mode": "both",
-      "desc": "A classic car event at Yattendon that the Basingstoke Classic Car Club attends.",
+      "desc": "A classic car event at Yattendon on the Basingstoke Classic Car Club calendar.",
       "url": "https://www.basingstokeclassiccarclub.org.uk/calendar.html",
       "source": "Basingstoke Classic Car Club",
       "sourceUrl": "https://www.basingstokeclassiccarclub.org.uk/calendar.html"
@@ -7097,7 +7237,7 @@
       "priceLook": null,
       "priceCar": null,
       "mode": "both",
-      "desc": "An event at Middle Wallop on the Basingstoke Classic Car Club calendar, which club members attend with their classic cars.",
+      "desc": "A classic car event at Middle Wallop on the Basingstoke Classic Car Club calendar.",
       "url": "https://www.basingstokeclassiccarclub.org.uk/calendar.html",
       "source": "Basingstoke Classic Car Club",
       "sourceUrl": "https://www.basingstokeclassiccarclub.org.uk/calendar.html"
@@ -7263,8 +7403,8 @@
       "sourceUrl": "https://www.haynesmuseum.org/whats-on/motoring-events/?category=3252&p=2"
     },
     {
-      "id": "r725cd5d6374a39e38ecb6b08",
-      "name": "Netley Marsh Show",
+      "id": "rcac8c4e1b786b3e9761a9ff3",
+      "name": "Netley Marsh",
       "type": "classic",
       "start": "2027-07-16",
       "end": "2027-07-18",
@@ -7277,7 +7417,7 @@
       "priceLook": null,
       "priceCar": null,
       "mode": "both",
-      "desc": "A three-day show at Netley Marsh featuring steam and vintage vehicles, attended by the Basingstoke Classic Car Club.",
+      "desc": "A three-day show at Netley Marsh featuring vintage and classic vehicles, attended by Basingstoke Classic Car Club.",
       "url": "https://www.nmscs.org.uk/",
       "source": "Basingstoke Classic Car Club",
       "sourceUrl": "https://www.basingstokeclassiccarclub.org.uk/calendar.html"
@@ -7861,6 +8001,26 @@
       "url": "https://www.gtm.org.uk/events/allford-at-alford-27",
       "source": "Grampian Transport Museum (more)",
       "sourceUrl": "https://www.gtm.org.uk/events"
+    },
+    {
+      "id": "r107486fa745e0b0ab6100fcb",
+      "name": "National Alfa Day 2027",
+      "type": "classic",
+      "start": "2027-08-15",
+      "end": "2027-08-15",
+      "timeKnown": false,
+      "venue": "Bicester Motion",
+      "town": "Bicester",
+      "postcode": "",
+      "lat": 51.89665,
+      "lon": -1.15188,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "The UK's largest gathering of Alfa Romeos, with on-track sessions where members can take their own Alfas out for fast laps.",
+      "url": "https://aroc-uk.com/events/national-alfa-day-2027/",
+      "source": "Alfa Romeo Owners Club, Kent & East Sussex Section (more)",
+      "sourceUrl": "https://aroc-uk.com/events"
     },
     {
       "id": "r51cbaff3112c8e000f0ba2a1",
@@ -8501,6 +8661,26 @@
       "url": "https://sidmouthclassiccarshow.co.uk/",
       "source": "Sidmouth Chamber of Commerce",
       "sourceUrl": "https://sidmouthclassiccarshow.co.uk/"
+    },
+    {
+      "id": "rbac641d041afc7a7d734a254",
+      "name": "Southern Alfa Day 2027",
+      "type": "classic",
+      "start": "2027-09-11",
+      "end": "2027-09-11",
+      "timeKnown": false,
+      "venue": "Amberley Museum",
+      "town": "Arundel",
+      "postcode": "",
+      "lat": 50.85427,
+      "lon": -0.55387,
+      "priceLook": null,
+      "priceCar": null,
+      "mode": "both",
+      "desc": "Alfa Romeo Owners Club gathering at Amberley Museum, an open-air museum in a former chalk quarry in the South Downs.",
+      "url": "https://aroc-uk.com/events/southern-alfa-day-2027/",
+      "source": "Alfa Romeo Owners Club, Kent & East Sussex Section (more)",
+      "sourceUrl": "https://aroc-uk.com/events"
     },
     {
       "id": "r3a98cd5223ebf09f3580ec63",

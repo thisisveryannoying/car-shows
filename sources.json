@@ -1614,6 +1614,78 @@
       "added": "followed",
       "from": "https://www.hooeoldmotorclub.org.uk/",
       "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Hever Castle",
+      "url": "https://www.hevercastle.co.uk/whats-on/cars-at-the-castle-2026/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Kent"
+    },
+    {
+      "name": "Kent Classic and Sports Car Club",
+      "url": "https://kcandscc.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Kent"
+    },
+    {
+      "name": "Kent's Classic Car Show (unverified)",
+      "url": "https://www.kentsclassiccarshow.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Kent"
+    },
+    {
+      "name": "Kent's All Ford Show (unverified)",
+      "url": "https://www.kentsallfordshow.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Kent"
+    },
+    {
+      "name": "Surrey and Sussex BMW Owners Club (more)",
+      "url": "https://surreysussexbmwoc.co.uk/events/month/2026-12/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Surrey and Sussex BMW Owners Club (more)",
+      "url": "https://surreysussexbmwoc.co.uk/events/list/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Kent's Classic Car Show (unverified) (more)",
+      "url": "https://www.kentsclassiccarshow.co.uk/other-events",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.kentsclassiccarshow.co.uk/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Kent's All Ford Show (unverified) (more)",
+      "url": "https://www.kentsallfordshow.co.uk/other-events",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.kentsallfordshow.co.uk/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Kent Classic and Sports Car Club (more)",
+      "url": "https://kcandscc.co.uk/kc-and-scc-events/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://kcandscc.co.uk/",
+      "addedOn": "2026-11-29"
     }
   ]
 }
