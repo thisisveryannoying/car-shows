@@ -1734,6 +1734,182 @@
       "added": "followed",
       "from": "https://www.sw1social.co.uk/",
       "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Essex Classic Vehicles",
+      "url": "https://www.essexclassicvehicles.co.uk/events-calendar",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Essex"
+    },
+    {
+      "name": "Jaguar Drivers' Club Essex (Area 33)",
+      "url": "https://jdc-essex.co.uk/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Essex"
+    },
+    {
+      "name": "EA7C",
+      "url": "https://ea7c.org/dates-for-your-diary/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Essex"
+    },
+    {
+      "name": "Association of Eastern Motor Clubs",
+      "url": "https://aemc.org.uk/events/upcoming?Clubs=77",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Essex"
+    },
+    {
+      "name": "Lodge Coaches",
+      "url": "https://www.lodgecoaches.co.uk/carshows",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Essex"
+    },
+    {
+      "name": "Carchaseheroes (Carver, Essex)",
+      "url": "https://www.carchaseheroes.com/locations/carver-essex",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Essex"
+    },
+    {
+      "name": "Hertford Town Council (Cars at the Castle)",
+      "url": "https://www.hertford.gov.uk/events-listings/cars-at-the-castle-6/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Hertfordshire"
+    },
+    {
+      "name": "Rotary in Harpenden (Classics on the Common, listed by Harpenden events page)",
+      "url": "https://www.harpenden.gov.uk/events-and-markets/events/event-2370?date=2026-07-22",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Hertfordshire"
+    },
+    {
+      "name": "Shuttleworth (The Shuttleworth Collection, Old Warden)",
+      "url": "https://www.shuttleworth.org/about/about-shuttleworth/news/2027-air-show-season-now-on-sale",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Bedfordshire"
+    },
+    {
+      "name": "Shuttleworth (The Shuttleworth Collection, Old Warden)",
+      "url": "https://www.shuttleworth.org/events/wings-wheels-air-show-2027",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Bedfordshire"
+    },
+    {
+      "name": "Cambridge Car Club",
+      "url": "https://www.cambridgecarclub.co.uk/event-calendar/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Cambridgeshire"
+    },
+    {
+      "name": "Great British Motor Shows",
+      "url": "https://greatbritishmotorshows.com/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Cambridgeshire"
+    },
+    {
+      "name": "Capel Manor Gardens (more)",
+      "url": "https://www.capelmanorgardens.co.uk/whats-on/events/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.capelmanorgardens.co.uk/whats-on/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "EA7C (more)",
+      "url": "https://ea7c.org/events-diary-2023/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://ea7c.org/dates-for-your-diary/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Whitewebbs Museum of Transport (more)",
+      "url": "https://www.whitewebbsmuseum.co.uk/news/sunday-open-days-calendar-2027",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.whitewebbsmuseum.co.uk/events",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Jaguar Drivers' Club Essex (Area 33) (more)",
+      "url": "https://jdc-essex.co.uk/events/list/page/2/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://jdc-essex.co.uk/events/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Carchaseheroes (Carver, Essex) (more)",
+      "url": "https://www.carchaseheroes.com/locations/calendar",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.carchaseheroes.com/locations/carver-essex",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Carchaseheroes (Carver, Essex) (more)",
+      "url": "https://www.carchaseheroes.com/calendar",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.carchaseheroes.com/locations/carver-essex",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Carchaseheroes (Carver, Essex) (more)",
+      "url": "https://www.carchaseheroes.com/premium-events",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.carchaseheroes.com/locations/carver-essex",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Association of Eastern Motor Clubs (more)",
+      "url": "https://aemc.org.uk/events/upcoming",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://aemc.org.uk/events/upcoming?Clubs=77",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Shuttleworth (The Shuttleworth Collection, Old Warden) (more)",
+      "url": "https://www.shuttleworth.org/events",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.shuttleworth.org/about/about-shuttleworth/news/2027-air-show-season-now-on-sale",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Rotary in Harpenden (Classics on the Common, listed by Harpenden events page) (more)",
+      "url": "https://www.harpenden.gov.uk/events-and-markets/events/events-and-markets/calendar",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.harpenden.gov.uk/events-and-markets/events/event-2370?date=2026-07-22",
+      "addedOn": "2026-11-29"
     }
   ]
 }
