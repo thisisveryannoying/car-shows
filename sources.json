@@ -1686,6 +1686,54 @@
       "added": "followed",
       "from": "https://kcandscc.co.uk/",
       "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Capel Manor Gardens",
+      "url": "https://www.capelmanorgardens.co.uk/whats-on/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Greater London"
+    },
+    {
+      "name": "Whitewebbs Museum of Transport",
+      "url": "https://www.whitewebbsmuseum.co.uk/events",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Greater London"
+    },
+    {
+      "name": "SW1 Social",
+      "url": "https://www.sw1social.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Greater London"
+    },
+    {
+      "name": "Whitewebbs Museum of Transport (more)",
+      "url": "https://www.whitewebbsmuseum.co.uk/news",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.whitewebbsmuseum.co.uk/events",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Whitewebbs Museum of Transport (more)",
+      "url": "https://www.whitewebbsmuseum.co.uk/enfield-pageant-of-motoring",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.whitewebbsmuseum.co.uk/events",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "SW1 Social (more)",
+      "url": "https://www.sw1social.co.uk/events",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.sw1social.co.uk/",
+      "addedOn": "2026-11-29"
     }
   ]
 }
