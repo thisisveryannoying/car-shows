@@ -1910,6 +1910,86 @@
       "added": "followed",
       "from": "https://www.harpenden.gov.uk/events-and-markets/events/event-2370?date=2026-07-22",
       "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Clacton Classic Car Club",
+      "url": "https://www.clactonclassiccarclub.org/diary/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Suffolk"
+    },
+    {
+      "name": "Suffolk Aviation Heritage",
+      "url": "https://suffolkaviationheritage.org/event/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Suffolk"
+    },
+    {
+      "name": "Suffolk Centre (Henham Steam Rally)",
+      "url": "https://www.suffolkcentre.org.uk/programme/46th-grand-henham-steam-rally/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Suffolk"
+    },
+    {
+      "name": "Worlington Beer & Cider Festival (Suffolk Motor Show)",
+      "url": "https://worlingtonbeerfestival.co.uk/suffolk-motor-show/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-29",
+      "focus": "car shows, meets and motoring events in Suffolk"
+    },
+    {
+      "name": "Shuttleworth (The Shuttleworth Collection, Old Warden) (more)",
+      "url": "https://www.shuttleworth.org/events?p=2",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.shuttleworth.org/about/about-shuttleworth/news/2027-air-show-season-now-on-sale",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Shuttleworth (The Shuttleworth Collection, Old Warden) (more)",
+      "url": "https://www.shuttleworth.org/events?p=3",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.shuttleworth.org/about/about-shuttleworth/news/2027-air-show-season-now-on-sale",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Shuttleworth (The Shuttleworth Collection, Old Warden) (more)",
+      "url": "https://www.shuttleworth.org/events?p=4",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.shuttleworth.org/about/about-shuttleworth/news/2027-air-show-season-now-on-sale",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Association of Eastern Motor Clubs (more)",
+      "url": "https://aemc.org.uk/msuk-calendar",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://aemc.org.uk/events/upcoming?Clubs=77",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Jaguar Drivers' Club Essex (Area 33) (more)",
+      "url": "https://jdc-essex.co.uk/events/list/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://jdc-essex.co.uk/events/",
+      "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Jaguar Drivers' Club Essex (Area 33) (more)",
+      "url": "https://jdc-essex.co.uk/events/month/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://jdc-essex.co.uk/events/",
+      "addedOn": "2026-11-29"
     }
   ]
 }
