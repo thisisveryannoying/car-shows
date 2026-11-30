@@ -2198,6 +2198,326 @@
       "added": "followed",
       "from": "https://delapreabbey.org/?information_id=7&route=information%2Finformation",
       "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Donington Park",
+      "url": "https://www.donington-park.co.uk/calendar/trackdays/car",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "Donington Park",
+      "url": "https://www.donington-park.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "Mallory Park Racing Circuit",
+      "url": "https://www.malloryparkcircuit.com/events/category/car-events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "Mallory Park Racing Circuit",
+      "url": "https://www.malloryparkcircuit.com/events/category/car-race-days/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "Mallory Park Racing Circuit",
+      "url": "https://www.malloryparkcircuit.com/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "Mallory Park Racing Circuit",
+      "url": "https://www.malloryparkcircuit.com/venue/mallory-park-racing-circuit/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "David Freer Events",
+      "url": "https://davidfreerevents.co.uk/a47-auto-jumble-classic-car-show-leicester/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "North Leicester MG Club",
+      "url": "https://www.northleicester-mg.org.uk/events_21.html",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Leicestershire and Rutland"
+    },
+    {
+      "name": "Lincs Auto Club",
+      "url": "https://www.lincsautoclub.co.uk/event-list",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "MG Car Club",
+      "url": "https://www.mgcc.co.uk/club-events-calendar/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "MG Car Club Lincolnshire Centre",
+      "url": "https://mgcclincolnshire.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "Border Motor Club",
+      "url": "https://www.bordermotorclub.co.uk/events",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "Lincs Wheels (No Limits Events & Promotions)",
+      "url": "https://www.lincswheels.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "Lincolnshire Classic Motor Show",
+      "url": "https://lincolnshireclassic.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "Baston Car & Bike Show",
+      "url": "https://www.bastoncarshow.com/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "Lincolnshire Vintage Vehicle Society",
+      "url": "https://www.lvvs.org.uk/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "Cadwell Park (MSV Trackdays)",
+      "url": "https://cadwellpark.msv.com/Calendar/Trackday/Car",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Lincolnshire"
+    },
+    {
+      "name": "Nottingham Sports Car Club",
+      "url": "https://nottinghamsportscarclub.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Nottinghamshire"
+    },
+    {
+      "name": "Dukeries Motor Club",
+      "url": "https://www.dukeries-motorclub.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Nottinghamshire"
+    },
+    {
+      "name": "TOMCC Nottingham Branch",
+      "url": "https://www.tomcc.org/Home/Branch/NT",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Nottinghamshire"
+    },
+    {
+      "name": "Great Northern Classics",
+      "url": "https://www.greatnorthernclassics.co.uk/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Derbyshire"
+    },
+    {
+      "name": "Kedleston Country House",
+      "url": "https://www.kedlestoncountryhouse.co.uk/events",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Derbyshire"
+    },
+    {
+      "name": "Surrey and Sussex BMW Owners Club (more)",
+      "url": "https://surreysussexbmwoc.co.uk/events/month/2027-02/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Jaguar Drivers' Club Essex (Area 33) (more)",
+      "url": "https://jdc-essex.co.uk/events/month/2027-02/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://jdc-essex.co.uk/events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Donington Park (more)",
+      "url": "https://www.donington-park.co.uk/calendar",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.donington-park.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Donington Park (more)",
+      "url": "https://www.donington-park.co.uk/calendar/full",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.donington-park.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Donington Park (more)",
+      "url": "https://www.donington-park.co.uk/calendar?filter=major",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.donington-park.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Mallory Park Racing Circuit (more)",
+      "url": "https://www.malloryparkcircuit.com/events/category/car-events/month/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.malloryparkcircuit.com/events/category/car-events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Mallory Park Racing Circuit (more)",
+      "url": "https://www.malloryparkcircuit.com/events/category/car-events/car-race-days/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.malloryparkcircuit.com/events/category/car-events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Mallory Park Racing Circuit (more)",
+      "url": "https://www.malloryparkcircuit.com/events/category/car-events/car-race-days/month/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.malloryparkcircuit.com/events/category/car-race-days/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Mallory Park Racing Circuit (more)",
+      "url": "https://www.malloryparkcircuit.com/events/month/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.malloryparkcircuit.com/events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "MG Car Club (more)",
+      "url": "https://www.mgcc.co.uk/club-events/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.mgcc.co.uk/club-events-calendar/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "MG Car Club Lincolnshire Centre (more)",
+      "url": "https://mgcclincolnshire.co.uk/events-calendar/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://mgcclincolnshire.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "MG Car Club Lincolnshire Centre (more)",
+      "url": "https://mgcclincolnshire.co.uk/mgccl-events/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://mgcclincolnshire.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "MG Car Club Lincolnshire Centre (more)",
+      "url": "https://mgcclincolnshire.co.uk/mgccl-events/natters/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://mgcclincolnshire.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "TOMCC Nottingham Branch (more)",
+      "url": "https://www.tomcc.org/Events/Index",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.tomcc.org/Home/Branch/NT",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Nottingham Sports Car Club (more)",
+      "url": "https://nottinghamsportscarclub.co.uk/events/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://nottinghamsportscarclub.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Great Northern Classics (more)",
+      "url": "https://www.greatnorthernclassics.co.uk/events/list/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.greatnorthernclassics.co.uk/events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Great Northern Classics (more)",
+      "url": "https://www.greatnorthernclassics.co.uk/events/month/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.greatnorthernclassics.co.uk/events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Dukeries Motor Club (more)",
+      "url": "https://www.dukeries-motorclub.co.uk/calendar/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.dukeries-motorclub.co.uk/",
+      "addedOn": "2026-11-30"
     }
   ]
 }
