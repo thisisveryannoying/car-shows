@@ -1,5 +1,16 @@
 [
   {
+    "at": "2026-11-30T10:47:52.455Z",
+    "read": 27,
+    "events": 563,
+    "sources": 292,
+    "added": 5,
+    "tokensIn": 306716,
+    "tokensOut": 83920,
+    "searches": 8,
+    "costUsd": 1.297
+  },
+  {
     "at": "2026-11-30T04:43:37.304Z",
     "read": 58,
     "events": 559,

@@ -2126,6 +2126,78 @@
       "added": "followed",
       "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
       "addedOn": "2026-11-30"
+    },
+    {
+      "name": "CarFest",
+      "url": "https://carfest.org/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Northamptonshire"
+    },
+    {
+      "name": "Northampton Rotary Club",
+      "url": "https://classic-car-rally.northamptonrotaryevents.org/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Northamptonshire"
+    },
+    {
+      "name": "Delapré Abbey",
+      "url": "https://delapreabbey.org/?information_id=7&route=information%2Finformation",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Northamptonshire"
+    },
+    {
+      "name": "Classic Car & Bike Meet (Earls Barton)",
+      "url": "https://www.classiccarmeet.co.uk/meetings?category=Earls+Barton",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Northamptonshire"
+    },
+    {
+      "name": "Whites of Earls Barton",
+      "url": "https://whitesofearlsbarton.co.uk/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Northamptonshire"
+    },
+    {
+      "name": "Snetterton Circuit (MotorSport Vision) (more)",
+      "url": "https://www.snetterton.co.uk/calendar/trackdays",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.snetterton.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Jaguar Drivers' Club Essex (Area 33) (more)",
+      "url": "https://jdc-essex.co.uk/events/month/2027-01/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://jdc-essex.co.uk/events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Classic Car & Bike Meet (Earls Barton) (more)",
+      "url": "https://www.classiccarmeet.co.uk/meetings",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.classiccarmeet.co.uk/meetings?category=Earls+Barton",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Delapré Abbey (more)",
+      "url": "https://delapreabbey.org/whats-on",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://delapreabbey.org/?information_id=7&route=information%2Finformation",
+      "addedOn": "2026-11-30"
     }
   ]
 }
