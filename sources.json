@@ -1990,6 +1990,142 @@
       "added": "followed",
       "from": "https://jdc-essex.co.uk/events/",
       "addedOn": "2026-11-29"
+    },
+    {
+      "name": "Snetterton Circuit (MotorSport Vision)",
+      "url": "https://www.snetterton.co.uk/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Norfolk"
+    },
+    {
+      "name": "Norwich Classic Vehicle Club",
+      "url": "https://www.norwichclassicvehicleclub.co.uk/events/",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Norfolk"
+    },
+    {
+      "name": "North Norfolk Classic Vehicle Club",
+      "url": "https://nncvc.org.uk/diary-and-event-details.html",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Norfolk"
+    },
+    {
+      "name": "Norfolk & Norwich Rover Owners Club",
+      "url": "https://www.norfolkandnorwichroveroc.co.uk/other-events",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Norfolk"
+    },
+    {
+      "name": "Spedeworth Motorsports (Great Yarmouth Stadium)",
+      "url": "https://www.spedeworth.co.uk/venue.php?name=yarmouth",
+      "enabled": true,
+      "added": "auto",
+      "addedOn": "2026-11-30",
+      "focus": "car shows, meets and motoring events in Norfolk"
+    },
+    {
+      "name": "Surrey and Sussex BMW Owners Club (more)",
+      "url": "https://surreysussexbmwoc.co.uk/events/month/2027-01/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Surrey and Sussex BMW Owners Club (more)",
+      "url": "https://surreysussexbmwoc.co.uk/events/list/?tribe-bar-date=2026-12-01",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Snetterton Circuit (MotorSport Vision) (more)",
+      "url": "https://www.snetterton.co.uk/calendar",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.snetterton.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Snetterton Circuit (MotorSport Vision) (more)",
+      "url": "https://www.snetterton.co.uk/calendar/full",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.snetterton.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Snetterton Circuit (MotorSport Vision) (more)",
+      "url": "https://www.snetterton.co.uk/calendar/trackdays/car",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.snetterton.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Snetterton Circuit (MotorSport Vision) (more)",
+      "url": "https://www.snetterton.co.uk/calendar?filter=major",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.snetterton.co.uk/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Shuttleworth (The Shuttleworth Collection, Old Warden) (more)",
+      "url": "https://www.shuttleworth.org/events?p=1",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.shuttleworth.org/about/about-shuttleworth/news/2027-air-show-season-now-on-sale",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Jaguar Drivers' Club Essex (Area 33) (more)",
+      "url": "https://jdc-essex.co.uk/events/month/2026-12/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://jdc-essex.co.uk/events/",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Norfolk & Norwich Rover Owners Club (more)",
+      "url": "https://www.norfolkandnorwichroveroc.co.uk/other-events-calendar",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.norfolkandnorwichroveroc.co.uk/other-events",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Norfolk & Norwich Rover Owners Club (more)",
+      "url": "https://www.norfolkandnorwichroveroc.co.uk/club-stand-events",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.norfolkandnorwichroveroc.co.uk/other-events",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Spedeworth Motorsports (Great Yarmouth Stadium) (more)",
+      "url": "https://www.spedeworth.co.uk/fixtures.php",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://www.spedeworth.co.uk/venue.php?name=yarmouth",
+      "addedOn": "2026-11-30"
+    },
+    {
+      "name": "Surrey and Sussex BMW Owners Club (more)",
+      "url": "https://surreysussexbmwoc.co.uk/events/category/hosted-by-us/",
+      "enabled": true,
+      "added": "followed",
+      "from": "https://surreysussexbmwoc.co.uk/event/fairmile-monthly-meeting-13/",
+      "addedOn": "2026-11-30"
     }
   ]
 }
